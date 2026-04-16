@@ -16,10 +16,9 @@ This is a **full-stack web application** built with:
 
 - **Database: Postgres**<br>
   Please install `pgAdmin4` to your desktop to connect to the database. <br> 
-**(chatgpt if not sure how to download)**
 
 
-- **Cloud Storage: Firebase**<br>
+- **Cloud Storage: Cloudinary**<br>
 For images storage.
 
 ## Prerequisites
@@ -56,14 +55,12 @@ Create new branch for each new features, and merge them to the main branch after
 
 ### Environment Variables
 
-Create a `.env` file in the project root. [Enviroment Files](https://drive.google.com/drive/folders/18TnzpFtfoGcbFf34ChF17go6dNTcAtz3?usp=sharing) <br>
-**(include .env file to the respective folders)**
-
+Create a `.env` file in the project root.
 
 
 ### Clone this repository
 ```bash
-https://github.com/jocelynyjss/tripmate.git
+https://github.com/jocelynyangg/Tripmate_FYP.git
 ```
 
 
