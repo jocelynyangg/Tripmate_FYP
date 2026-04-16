@@ -1,0 +1,366 @@
+/* ================= PAGE ================= */
+
+.enquiry-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+/* ================= HEADER ================= */
+
+.enquiry-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.back-to-packages-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0;
+}
+
+.back-to-packages-btn:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* ================= LAYOUT ================= */
+
+.enquiry-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+/* ================= EMPTY ENQUIRY ================= */
+
+.empty-enquiry {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 160px 0 120px;
+  text-align: center;
+}
+
+.empty-enquiry h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.empty-enquiry p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+.explore-packages-btn {
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: #111827;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.explore-packages-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* ================= FORM ================= */
+
+.enquiry-form {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.enquiry-form h3 {
+  margin-bottom: 24px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+}
+
+/* inputs */
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  width: 100%;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-grid textarea {
+  grid-column: span 2;
+  resize: vertical;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  margin-bottom: 2px;
+}
+
+/* ================= ERROR STATES ================= */
+
+.input-error {
+  border-color: #ef4444 !important;
+  background: #fff5f5;
+}
+
+.error-text {
+  grid-column: span 1;
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 6px;
+  margin-bottom: 4px;
+   min-height: 14px;
+}
+
+/* span full width when needed */
+.form-grid .error-text:nth-child(odd) {
+  grid-column: span 2;
+}
+
+/* ================= SUMMARY ================= */
+
+.trip-summary {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
+  position: sticky;
+  top: 120px;
+  height: fit-content;
+}
+
+.trip-summary h4 {
+  margin-bottom: 16px;
+}
+
+.summary-item {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 999px;
+  background: #111827;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* ================= TRIP SUMMARY LIST ================= */
+
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 20px;
+}
+
+.summary-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+}
+
+.summary-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.summary-meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.summary-remove-btn {
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.summary-remove-btn:hover {
+  color: #ef4444;
+}
+
+/* ================= IDENTIFIABLE SUMMARY ================= */
+
+.summary-card.detailed {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.summary-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.summary-destination {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.summary-style {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #1d4ed8;
+  width: fit-content;
+}
+
+.summary-referral {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 3px 8px;
+  font-size: 11px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #fb923c;
+  width: fit-content;
+  text-transform: uppercase;
+}
+
+/* ================= SELECTED PACKAGES ================= */
+
+.selected-packages {
+  margin-top: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.selected-packages .travel-card {
+  flex: 0 0 340px;
+}
+
+/* ================= PHONE INPUT ================= */
+
+.phone-input-wrapper {
+  position: relative;
+  grid-column: span 1;
+  z-index: 20;
+}
+
+.phone-container {
+  width: 100%;
+}
+
+.phone-input {
+  width: 100% !important;
+  height: 48px !important;
+  padding-left: 64px !important;
+  padding-right: 14px !important;
+  border-radius: 10px !important;
+  border: 1px solid #e5e7eb !important;
+  font-size: 14px !important;
+}
+
+.phone-input:focus {
+  border-color: #2563eb !important;
+}
+
+.phone-input.input-error {
+  border-color: #ef4444 !important;
+  background: #fff5f5 !important;
+}
+
+.phone-flag-btn {
+  width: 52px !important;
+  height: 48px !important;
+  border-radius: 10px 0 0 10px !important;
+  border-right: 1px solid #e5e7eb !important;
+  background: #fff !important;
+}
+
+.phone-flag-btn .arrow {
+  display: none !important;
+}
+
+.phone-dropdown {
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  left: 0 !important;
+  width: 360px !important;
+  max-width: 85vw !important;
+  z-index: 9999 !important;
+  background: #fff;
+  border-radius: 12px !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.14) !important;
+}
+
+.phone-dropdown .country-list {
+  max-height: min(520px, 65vh) !important;
+  overflow-y: auto !important;
+}

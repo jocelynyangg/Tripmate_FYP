@@ -1,0 +1,10 @@
+*/node_modules
+*/build
+*/.env
+*/old.env*
+*/.env.*
+*/.deployment
+*/.azureignore
+.vscode
+package-lock.json
+*/package-lock.json

@@ -1,0 +1,132 @@
+.memories-title {
+    text-align: center;
+    margin-top: 150px;
+}
+
+/* Container and Card Base */
+.live-tile-container {
+    flex: 1 1 calc(33.33% - 24px); /* Shows 2 per row on desktop */
+    min-width: 300px; /* Prevents cards from getting too small */
+    height: 350px; /* Reduced height slightly for better grid fit */
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.live-tile-container:hover {
+    transform: scale(1.02);
+}
+
+
+.live-tile-container:hover .tile-bg {
+    transform: scale(1.25); /* Slow zoom in on hover */
+}
+
+
+.tile-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;      /* Mandatory for backgrounds */
+    background-position: center; /* Mandatory for centering */
+    background-repeat: no-repeat;
+    display: block;              /* Ensures it behaves as a box */
+    position: absolute;          /* To fill the container behind the overlay */
+    top: 0;
+    left: 0;
+    z-index: 1;                  /* Move it to the back layer */
+    transition: transform 10s linear;
+    transform: scale(1.1);
+}
+
+.tile-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;                  /* Ensure text is ABOVE the image */
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);
+    display: flex;
+    align-items: flex-end;
+    padding: 40px;
+    justify-content: space-between;
+}
+
+.tile-title {
+    color: white;
+    font-size: 2.5rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.tile-location {
+    color: rgba(255,255,255,0.8);
+    font-size: 1.2rem;
+}
+
+/* Updated Floating Play Button */
+.play-button-circle {
+    /* UPDATED: Reduced from 80px to 60px */
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    min-height: 60px;
+    
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    /* UPDATED: Slightly smaller icon font size */
+    font-size: 1.2rem; 
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.live-tile-container:hover .play-button-circle {
+    background: white;
+    color: black;
+    transform: rotate(360deg);
+}
+
+.live-tiles-grid {
+    display: flex;
+    flex-wrap: wrap; /* Allows cards to wrap to the next line */
+    gap: 24px; /* Space between the cards */
+    padding: 20px 0;
+    justify-content: flex-start;
+    width: 100%;
+    margin: 0px auto;
+}
+
+/* Styling for the dates inside the Live Tile overlay */
+.tile-info .trip-dates {
+    color: rgba(255, 255, 255, 0.9); /* Off-white for better readability */
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+    display: block; /* Ensures it sits on its own line */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow for clarity */
+}
+
+/* Ensure the title text centers itself vertically within the info box */
+.tile-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    /* Optional: If you want the text itself to be centered horizontally too, uncomment below */
+    /* text-align: center; */
+}
+
+.tile-title {
+    color: white;
+    font-size: 2.2rem; /* Slightly smaller to fit 3-column layout better */
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

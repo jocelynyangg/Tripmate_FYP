@@ -1,0 +1,183 @@
+/* =========================
+   AGENCY DASHBOARD (PAGE)
+   ========================= */
+
+.agency-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 72px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  /* ---------- HEADER ---------- */
+  .dashboard-header {
+    max-width: 640px;
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    p {
+      font-size: 15px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .dashboard-section {
+  border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 28px;
+    background: #ffffff;
+  }
+
+  .section-subtitle {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-left: 0;
+  }
+
+  /* ---------- METRICS GRID (DEFAULT) ---------- */
+  .dashboard-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  /* ---------- PACKAGE METRICS (3 CARDS ONLY) ---------- */
+  .packages-metrics {
+    grid-template-columns: repeat(3, minmax(220px, 150px));
+    justify-content: center;
+  }
+
+  /* ---------- ENQUIRY METRICS (MANY CARDS) ---------- */
+  .dashboard-section .dashboard-metrics {
+    grid-template-columns: repeat(5, minmax(180px, 1fr));
+  }
+
+
+  /* ---------- METRIC CARD ---------- */
+  .metric-card {
+    padding: 20px 22px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+
+    min-height: 110px;
+
+    transition: all 0.2s ease;
+
+    &.clickable:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    &.highlight {
+      border-color: #22c55e;
+       background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf3 100%);
+    }
+
+    &.muted {
+      opacity: 0.75;
+    }
+
+    /* scoped text */
+    .metric-value {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .metric-label {
+      font-size: 13px;
+      color: #64748b;
+    }
+  }
+
+  /* ---------- STATUS COLORS ---------- */
+  .stat-draft { color: #f59e0b; }
+  .stat-listed { color: #2563eb; }
+  .stat-unlisted { color: #475569; }
+
+  .stat-new { color: #16a34a; }
+  .stat-contacted { color: #0ea5e9; }
+  .stat-interested { color: #8b5cf6; }
+  .stat-booked { color: #16a34a; }
+  .stat-cancelled { color: #ef4444; }
+  .stat-closed { color: #64748b; }
+}
+
+
+
+/* ----------  MOBILE RESPONSIVE ----------  */
+
+.agency-dashboard {
+
+  /* =========================
+     MOBILE RESPONSIVE
+     ========================= */
+
+  /* Tablets & below */
+  @media (max-width: 1024px) {
+    padding: 56px 20px;
+    gap: 32px;
+
+    .dashboard-section .dashboard-metrics {
+      grid-template-columns: repeat(3, minmax(160px, 1fr));
+    }
+  }
+
+  /* Phones */
+  @media (max-width: 768px) {
+
+    .dashboard-header h1 {
+      font-size: 26px;
+    }
+
+    /* Packages: stack cards */
+    .packages-metrics {
+      grid-template-columns: 1fr;
+    }
+
+    /* Enquiries: 2 per row */
+    .dashboard-section .dashboard-metrics {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .metric-card {
+      min-height: 96px;
+      padding: 16px 18px;
+
+      .metric-value {
+        font-size: 26px;
+      }
+    }
+  }
+
+  /* Small phones */
+  @media (max-width: 480px) {
+
+    .dashboard-section .dashboard-metrics {
+      grid-template-columns: 1fr;
+    }
+
+    .metric-card {
+      min-height: 88px;
+    }
+  }
+}

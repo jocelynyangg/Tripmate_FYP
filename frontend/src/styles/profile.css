@@ -1,0 +1,167 @@
+.main.user {
+    display: flex;
+    max-width: 1000px;
+    min-width: 80%;
+    margin: auto;
+    text-align: left;
+    row-gap: 20px;
+    padding-top: 60px;
+    padding-bottom: 50px;
+    height: fit-content;
+
+    .profile-card {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        width: fit-content;
+        height: fit-content;
+        text-align: center;
+        justify-content: center;
+        margin: 30px 0;
+        padding: 40px 60px;
+        background-color: white;
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            margin: 10px auto;
+            margin-top: 0;
+        }
+
+        .name {
+            font-weight: bold;
+        }
+
+        .username {
+            color: var(--grey-font);
+        }
+
+        .follow-detail {
+            display: flex;
+            margin: 30px auto;
+            text-transform: uppercase;
+            gap: 20px;
+            color: var(--dark-grey);
+            font-size: 10px;
+
+            .number {
+                font-size: 25px;
+            }
+        }
+
+        .follow-detail>div {
+            cursor: pointer;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            width: auto;
+            min-width: max-content;
+            justify-content: center;
+        }
+    }
+
+    .dashboard {
+        width: 100vw;
+        padding-top: 170px;
+        padding-bottom: 100px;
+        padding-left: 40px;
+        padding-right: 20px;
+
+        .tab-nav {
+            padding-bottom: 15px;
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        .tab-content {
+            width: 100%;
+            padding: 0px;
+            position: relative;
+
+            .tab-container {
+                row-gap: 30px;
+
+                .location {
+                    position: absolute;
+                    z-index: 2;
+                    top: 10px;
+                    left: 20px;
+                    background-color: white;
+
+                    svg {
+                        color: red;
+                    }
+                }
+
+                .link {
+                    margin-top: 10px;
+                }
+
+                .content {
+                    cursor: pointer;
+                    position: relative;
+
+                    .image {
+                        width: 100%;
+                        border-radius: 8px;
+                        min-height: 200px;
+                        object-fit: cover;
+                        aspect-ratio: 16 / 9;
+                    }
+
+                    .username {
+                        font-weight: bold;
+                    }
+
+                    .dropdown {
+                        top: 10px;
+                        right: 20px;
+                        padding: 5px 8px;
+                        border-radius: 50px;
+                        position: absolute; 
+                        background-color: rgba(0, 0, 0, 0.3);
+                        z-index: 99;
+
+                        svg {
+                            color: white;
+                            font-size: 20px;
+                        }
+                    }
+
+                    .dropdown:hover {
+                        background-color: rgba(0, 0, 0, 0.5);
+                    }
+
+                    .delete:hover {
+                        color: red !important;
+                    }
+
+                    .title {
+                        padding-top: 8px;
+                        font-weight: 500;
+                        font-size: 18px;
+                        padding-bottom: 8px;
+                    }
+
+                    .small-profile-photo {
+                        width: 30px;
+                        height: 30px;
+                    }
+                    .dates {
+                        font-size: 15px;
+                    }
+
+                    .action {
+                        display: flex;
+                        align-items: center;
+                        column-gap: 10px;
+                    }
+                }
+            }
+        }
+    }
+
+}

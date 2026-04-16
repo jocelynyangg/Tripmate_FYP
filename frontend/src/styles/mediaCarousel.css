@@ -1,0 +1,77 @@
+/* ===============================
+   MEDIA CAROUSEL (SHARED)
+=============================== */
+
+.media-carousel {
+  background: #000;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+
+  .carousel-slide {
+    min-width: 100%;
+  }
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.media-carousel .carousel-slide {
+  min-width: 100%;
+}
+
+.carousel-slide img,
+.carousel-slide video {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 24px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel-btn.left {
+  left: 10px;
+}
+
+.carousel-btn.right {
+  right: 10px;
+}
+
+.media-carousel-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-dots.outside {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.carousel-dots.outside .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #cfd6dd;
+  cursor: pointer;
+}
+
+.carousel-dots.outside .dot.active {
+  background: #2563eb;
+}

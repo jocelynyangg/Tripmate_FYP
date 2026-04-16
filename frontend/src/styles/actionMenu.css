@@ -1,0 +1,90 @@
+/* ================================
+   ACTION MENU (ROOT)
+================================ */
+.action-menu {
+  position: relative;
+  display: inline-block;
+}
+
+/* ================================
+   TRIGGER (⋯)
+================================ */
+.action-menu > .menu-trigger {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+
+  font-size: 18px;
+  color: #111827;
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  user-select: none;
+
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.action-menu > .menu-trigger:hover {
+  background: #ffffff;
+  transform: scale(1.05);
+}
+
+/* ================================
+   DROPDOWN (KEY FIX)
+================================ */
+.action-menu > .menu-dropdown {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+
+  min-width: 150px;
+
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+
+  z-index: 9999;
+  overflow: hidden; /* REQUIRED for divider visibility */
+}
+
+/* ================================
+   MENU ITEMS
+================================ */
+.action-menu > .menu-dropdown > .menu-item {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #111827;
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition: background 0.15s ease;
+}
+
+.action-menu > .menu-dropdown > .menu-item:hover {
+  background: #f3f4f6;
+}
+
+/* Danger item */
+.action-menu > .menu-dropdown > .menu-item.danger {
+  color: #dc2626;
+}
+
+/* ================================
+   DIVIDER (THIS WAS THE MISSING PIECE)
+================================ */
+.action-menu > .menu-dropdown > .menu-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 6px 0;
+  flex-shrink: 0;
+}
